@@ -1,0 +1,75 @@
+CREDIT CARD FRAUD DETECTION - SAMPLING ASSIGNMENT
+DETAILED ANALYSIS REPORT
+RESULTS TABLE
+                         Sampling1 (Simple Random)  Sampling2 (Systematic)  Sampling3 (Stratified)  Sampling4 (Cluster)  Sampling5 (Bootstrap)
+M1: Logistic Regression                      88.31                   94.81                   87.01                94.81                  93.51
+M2: Decision Tree                            92.21                   94.81                   94.81                93.51                  92.21
+M3: Random Forest                            98.70                  100.00                   98.70               100.00                 100.00
+M4: SVM                                      85.71                   96.10                   92.21                93.51                  98.70
+M5: KNN                                      75.32                   76.62                   72.73                71.43                  79.22
+
+ANSWER: WHICH SAMPLING GIVES BEST ACCURACY ON WHICH MODEL
+M1: Logistic Regression
+ Best Sampling: Sampling2 (Systematic)
+   Best Accuracy: 94.81%
+
+M2: Decision Tree
+ Best Sampling: Sampling2 (Systematic)
+   Best Accuracy: 94.81%
+
+M3: Random Forest
+ Best Sampling: Sampling2 (Systematic)
+   Best Accuracy: 100.00%
+
+M4: SVM
+ Best Sampling: Sampling5 (Bootstrap)
+   Best Accuracy: 98.70%
+
+M5: KNN
+ Best Sampling: Sampling5 (Bootstrap)
+   Best Accuracy: 79.22%
+
+BEST MODEL FOR EACH SAMPLING TECHNIQUE
+Sampling1 (Simple Random)
+   Best Model: M3: Random Forest
+ Best Accuracy: 98.70%
+
+Sampling2 (Systematic)
+   Best Model: M3: Random Forest
+ Best Accuracy: 100.00%
+
+Sampling3 (Stratified)
+   Best Model: M3: Random Forest
+ Best Accuracy: 98.70%
+
+Sampling4 (Cluster)
+   Best Model: M3: Random Forest
+ Best Accuracy: 100.00%
+
+Sampling5 (Bootstrap)
+   Best Model: M3: Random Forest
+ Best Accuracy: 100.00%
+
+OVERALL BEST COMBINATION
+Model: M3: Random Forest
+Sampling Technique: Sampling2 (Systematic)
+Accuracy: 100.00%
+
+SUMMARY TABLE
+                  Model Best Sampling Technique  Best Accuracy (%)  Worst Accuracy (%)  Improvement (%)
+M1: Logistic Regression  Sampling2 (Systematic)              94.81               87.01             7.80
+      M2: Decision Tree  Sampling2 (Systematic)              94.81               92.21             2.60
+      M3: Random Forest  Sampling2 (Systematic)             100.00               98.70             1.30
+                M4: SVM   Sampling5 (Bootstrap)              98.70               85.71            12.99
+                M5: KNN   Sampling5 (Bootstrap)              79.22               71.43             7.79
+
+STATISTICAL INSIGHTS
+Average accuracy: 90.60%
+Standard deviation: 8.68%
+Highest accuracy: 100.00%
+Lowest accuracy: 71.43%
+Range: 28.57%
+
+Sampling Technique Performance (Times being best):
+  Sampling2 (Systematic): 3 model(s)
+  Sampling5 (Bootstrap): 2 model(s)

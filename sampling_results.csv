@@ -1,0 +1,6 @@
+,Sampling1 (Simple Random),Sampling2 (Systematic),Sampling3 (Stratified),Sampling4 (Cluster),Sampling5 (Bootstrap)
+M1: Logistic Regression,88.31,94.81,87.01,94.81,93.51
+M2: Decision Tree,92.21,94.81,94.81,93.51,92.21
+M3: Random Forest,98.7,100.0,98.7,100.0,100.0
+M4: SVM,85.71,96.1,92.21,93.51,98.7
+M5: KNN,75.32,76.62,72.73,71.43,79.22
